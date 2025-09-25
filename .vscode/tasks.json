@@ -1,0 +1,12 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Node.js app",
+			"type": "shell",
+			"command": "npx ts-node src/handler.ts",
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
